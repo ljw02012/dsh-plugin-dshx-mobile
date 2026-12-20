@@ -1,6 +1,6 @@
 {
   "name": "dshx-mobile",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "DSHX 自写移动端网页适配：圆角抽屉、键盘避让、回车换行、附件与全屏右侧面板",
   "type": "module",
   "main": "lib/index.js",
