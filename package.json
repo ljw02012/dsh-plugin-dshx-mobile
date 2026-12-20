@@ -28,5 +28,22 @@
   },
   "engines": {
     "node": ">=24.0.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ljw02012/dsh-plugin-dshx-mobile.git"
+  },
+  "homepage": "https://github.com/ljw02012/dsh-plugin-dshx-mobile#readme",
+  "bugs": {
+    "url": "https://github.com/ljw02012/dsh-plugin-dshx-mobile/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis-plugin",
+    "dshx-mobile",
+    "android",
+    "material-3"
+  ]
 }
